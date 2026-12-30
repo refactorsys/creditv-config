@@ -33,7 +33,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: health
 
 url:
   messaging: http://backoffice-firebase/backoffice/api/v1/messaging
