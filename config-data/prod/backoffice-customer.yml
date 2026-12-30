@@ -31,7 +31,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: health
 api:
   backoffice-cliente:
     url: lb://backoffice-cliente/backoffice/api/v1/find/
